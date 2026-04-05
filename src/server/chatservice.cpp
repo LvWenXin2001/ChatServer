@@ -6,9 +6,6 @@
 using namespace std;
 using namespace muduo;
 
-// ChatService* ChatService::_instance = nullptr;
-// mutex ChatService::_mtx;
-
 // 单例对象的接口函数
 ChatService *ChatService::instance()
 {
